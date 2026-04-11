@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aura_bg">#FFFDF8</color>
+    <color name="aura_surface">#FFFFFFFF</color>
+    <color name="aura_on_surface">#FF1C1B16</color>
+    <color name="aura_muted">#FF6B6560</color>
+    <color name="aura_primary">#FFC45C26</color>
+    <color name="aura_primary_dark">#FF8B3A12</color>
+    <color name="aura_secondary">#FF2D6A4E</color>
+    <color name="aura_outline">#FFE7E0D6</color>
+
+    <color name="type_spiritual">#FF6B4FA0</color>
+    <color name="type_heritage">#FFC45C26</color>
+    <color name="type_nature">#FF2D6A4E</color>
+    <color name="type_adventure">#FF1E6FAF</color>
+    <color name="type_beach">#FF1493A8</color>
+
+    <color name="profile_page_bg">#FFFFF4EC</color>
+    <color name="profile_card_light">#FFFFFBF7</color>
+    <color name="profile_section_title">#FF2A2520</color>
+    <color name="profile_accent_soft">#FFFFD8C2</color>
+    <color name="profile_image_card">#FFFFFFFF</color>
+    <color name="profile_sign_out_text">#FFC45C26</color>
+</resources>
